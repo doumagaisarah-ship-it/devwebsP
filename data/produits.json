@@ -1,1 +1,26 @@
-[]
+[
+  {
+    "id": "p01",
+    "nom": "Montre connectée sport",
+    "prix": 22400,
+    "prixAvant": 28000,
+    "categorie": "Électronique",
+    "boutiqueId": "b02",
+    "image": "assets/images/p01.jpg",
+    "description": "Montre étanche avec suivi du sommeil et des pas, autonomie de 7 jours.",
+    "stock": 18,
+    "note": 4.5
+  },
+  {
+    "id": "p02",
+    "nom": "iphone 13 mini",
+    "prix": 140000,
+    "prixAvant": null,
+    "categorie": "Électronique",
+    "boutiqueId": "b01",
+    "image": "assets/images/p02.jpg",
+    "description": "telephone neuf sceller a coque noir 128Go version A.",
+    "stock": 13,
+    "note": 10
+  }
+]
